@@ -1,0 +1,58 @@
+cff-version: 1.2.0
+message: Please cite the SPARC paper when using this software.
+type: software
+title: SPARC
+authors:
+- given-names: Liang
+  family-names: Zhao
+- given-names: Jinwei
+  family-names: Li
+- given-names: Shubin
+  family-names: Ma
+- given-names: Wenhao
+  family-names: Zhou
+- given-names: Chuanye
+  family-names: He
+- given-names: Xiaoyi
+  family-names: Wang
+- given-names: Yu
+  family-names: Shao
+  email: python@mail.dlut.edu.cn
+- given-names: Huixuan
+  family-names: Ling
+- given-names: Xinyu
+  family-names: Wang
+- given-names: Liang
+  family-names: Zou
+- given-names: Liqun
+  family-names: Lu
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: 'SPARC: Semantic Posterior Inference with Adaptive Reliability Calibration for Incomplete and Partially Aligned Multi-View Clustering'
+  authors:
+  - given-names: Liang
+    family-names: Zhao
+  - given-names: Jinwei
+    family-names: Li
+  - given-names: Shubin
+    family-names: Ma
+  - given-names: Wenhao
+    family-names: Zhou
+  - given-names: Chuanye
+    family-names: He
+  - given-names: Xiaoyi
+    family-names: Wang
+  - given-names: Yu
+    family-names: Shao
+  - given-names: Huixuan
+    family-names: Ling
+  - given-names: Xinyu
+    family-names: Wang
+  - given-names: Liang
+    family-names: Zou
+  - given-names: Liqun
+    family-names: Lu
+  year: 2027
+  conference:
+    name: The 41st AAAI Conference on Artificial Intelligence (AAAI-27)
